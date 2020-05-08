@@ -7,8 +7,9 @@ Run `get_chemical` command on "chemsep_operation" file. It will create chemical 
 In "fugacity" file, which is actually an interface, all the required operations can be done related to fugacity and activity coefficient calculations.
 
 ***EXAMPLE***
-Library index for Water:1921 !!! Library index vs Chemical name pairs can be found on "names.txt" file.
+Library index for Water:1921 
 Library index for Ethanol:1102
+!!! Library index vs Chemical name pairs can be found on "names.txt" file.
 
 chem1 = get_chemical("1921")  --Get chemical objects
 chem2 = get_chemical("1102")
@@ -16,7 +17,7 @@ chem2 = get_chemical("1102")
 fugacity_liquid([chem1,chem2], 320, [0.7,0.3], method="Unifac", kij_input = None, kij_tune=None)
 
 ### Pressure-Temperature Flash calculations
-****EXAMPLE****
+***EXAMPLE***
 
 chem1 = get_chemical("1921")
 chem2 = get_chemical("1102")
